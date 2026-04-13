@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: wonderland-widescreen
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 18.20.8
+      - key: MONGODB_DB_NAME
+        value: Movie
+      - key: MONGODB_URI
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
